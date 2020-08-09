@@ -5,7 +5,7 @@ I monitor temperature using 433 MHz wireless signals which are collected from ba
 ## Installation
 ### Hardware
 * Lenovo Laptop
-    > i5 quad cores @ 2.0 GHz, 8 Gigabytes RAM, 120 Gigabytes local storage
+    > i5 quad core @ 2.0 GHz, 8 Gigabytes RAM, 120 Gigabytes local storage
 * AcuRite Wireless Indoor Outdoor Temperature and Humidity Sensor
     > Wireless weather-resistant sensor for accurate indoor/outdoor temperature and humidity
 Remote sensor reaches up to 330 feet (100 meters) using 433 MHz wireless signal
