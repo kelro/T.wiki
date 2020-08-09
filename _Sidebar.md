@@ -1,2 +1,6 @@
 ## [[Project Name|https://github.com/kelro/T/wiki#project-name]] 
-## [[Description|https://github.com/kelro/T/wiki#description]]
+## [[Description|https://github.com/kelro/T/wiki#description]] 
+## [[Installation|https://github.com/kelro/T/wiki#installation]] 
+## [[Usage|https://github.com/kelro/T/wiki#usage]] 
+## [[Description|https://github.com/kelro/T/wiki#description]] 
+## [[Description|https://github.com/kelro/T/wiki#description]] 
