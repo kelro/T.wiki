@@ -20,6 +20,7 @@ Company Based in Lake Geneva, WI, USA - Since 1943
 * [Ubuntu Linux Desktop](https://ubuntu.com/download/desktop/)
 * [Node.js](https://nodejs.org/en/)
 * [Node-Red](https://nodered.org/)
+* [InfluxDB](https://www.influxdata.com/)
 * [Grafana](https://github.com/grafana/)
 * [rtl_433](https://github.com/merbanan/rtl_433/)
 ## Usage
