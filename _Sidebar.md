@@ -2,5 +2,6 @@
 ## [[Description|https://github.com/kelro/T/wiki#description]] 
 ## [[Installation|https://github.com/kelro/T/wiki#installation]] 
 ## [[Usage|https://github.com/kelro/T/wiki#usage]] 
-## [[Description|https://github.com/kelro/T/wiki#description]] 
-## [[Description|https://github.com/kelro/T/wiki#description]] 
+## [[Contributing|https://github.com/kelro/T/wiki#contributing]] 
+## [[Credits|https://github.com/kelro/T/wiki#credits]] 
+## [[License|https://github.com/kelro/T/wiki#license]] 
